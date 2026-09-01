@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b0f;
+    color: white;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    height: 70px;
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #aaa;
+    text-decoration: none;
+
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px;
+}
+
+.hero h2 {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #999;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    padding: 14px 28px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #000;
+
+    cursor: pointer;
+
+    transition: transform 0.2s;
+}
+
+.hero button:hover {
+    transform: scale(1.05);
+}
+
+
+/* MACHINES */
+
+.machines-section {
+    width: 84%;
+    max-width: 1300px;
+
+    margin: auto;
+    padding: 60px 0;
+}
+
+.machines-section > h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+
+/* MACHINE GRID */
+
+.machine-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+/* MACHINE CARD */
+
+.machine-card {
+    flex: 1 1 400px;
+
+    background: #141419;
+
+    border: 1px solid #25252d;
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.machine-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #666;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+
+/* IMAGE */
+
+.machine-image {
+    height: 220px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #101014;
+
+    overflow: hidden;
+}
+
+.machine-image img {
+    max-width: 80%;
+    max-height: 80%;
+
+    transition: transform 0.4s ease;
+}
+
+.machine-card:hover .machine-image img {
+    transform: scale(1.08);
+}
+
+
+/* INFO */
+
+.machine-info {
+    padding: 25px;
+}
+
+.machine-info h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+
+/* COMPONENTS */
+
+.components {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.component {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px;
+
+    background: #1b1b22;
+
+    border-radius: 8px;
+
+    transition: background 0.2s;
+}
+
+.component:hover {
+    background: #25252d;
+}
+
+.component span {
+    color: #888;
+}
+
+.component strong {
+    color: white;
+}
+
+
+/* BUTTON */
+
+.view-button {
+    width: 100%;
+
+    margin-top: 20px;
+    padding: 12px;
+
+    border: 1px solid #333;
+    border-radius: 8px;
+
+    background: transparent;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.view-button:hover {
+    background: white;
+    color: black;
+}
+.machine-card.selected {
+    transform: translateY(-10px) scale(1.02);
+    border-color: white;
+}

@@ -3,10 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>my machines</title>
+
+    <title>MyMachines</title>
+
+    <link rel="stylesheet" href="stylesheet.css">
 </head>
+
 <body>
-    <h1>My machines</h1>
-    <h2>hovedmaskin</h2>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">MyMachines</h1>
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#machines">Machines</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+            <h2>My Machines</h2>
+            <p>dette er mine fysiske/virtuelle maskiner</p>
+
+            <button id="exploreBtn">Explore Machines</button>
+        </section>
+
+
+      <section id="machines" class="machines-section">
+    <h2>Machines</h2>
+
+    <div id="machine-grid" class="machine-grid"></div>
+</section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
 </body>
 </html>
