@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>My Website</title>
+
+    <style>
+
+        body {
+            background-color: black;
+            margin: 0;
+        }
+
+
+        .title-card {
+            color: white;
+            background-color: black;
+            border: 3px solid #5e5e5e;
+
+            text-align: center;
+
+            width: 500px;
+            margin: 30px auto;
+
+            padding: 5px;
+
+            border-radius: 10px;
+        }
+
+
+        .content-row {
+            display: flex;
+            align-items: center;
+
+            width: 750px;
+
+            margin: 40px auto;
+
+            gap: 10px;
+        }
+
+
+        .text-box {
+            width: 500px;
+            min-width: 500px;
+
+            box-sizing: border-box;
+
+            padding: 20px;
+
+            background-color: black;
+            color: white;
+
+            border: 3px solid gray;
+
+            text-align: left;
+        }
+
+
+        .image-section {
+            position: relative;
+
+            width: 200px;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+
+        .side-image {
+            width: 200px;
+            min-width: 200px;
+
+            height: 200px;
+
+            box-sizing: border-box;
+
+            object-fit: contain;
+
+            border: 3px solid gray;
+        }
+
+
+        .list-container {
+            width: 200px;
+
+            margin: 0;
+            padding: 0;
+        }
+
+
+        .list-button {
+            display: block;
+
+            width: 200px;
+
+            box-sizing: border-box;
+
+            margin: 0;
+            padding: 5px;
+
+            background-color: black;
+            color: white;
+
+            border: 3px solid gray;
+            border-top: none;
+
+            cursor: pointer;
+
+            font-size: 14px;
+
+            text-align: center;
+
+            border-radius: 0 0 10px 10px;
+        }
+
+
+        .list-button:hover {
+            background-color: gray;
+        }
+
+
+        .list-button {
+            list-style: none;
+        }
+
+
+        .list-button::-webkit-details-marker {
+            display: none;
+        }
+
+
+        .list-box {
+            position: absolute;
+
+            left: 100%;
+            top: 0;
+
+            margin-left: 15px;
+
+            width: 300px;
+
+            box-sizing: border-box;
+
+            padding: 20px;
+
+            background-color: black;
+            color: white;
+
+            border: 3px solid gray;
+
+            z-index: 10;
+        }
+
+
+        .list-box li {
+            margin: 10px 0;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <div class="title-card">
+
+        <h2>INTRO TIL GIT / GITHUB / GIT BASH</h2>
+
+    </div>
+
+
+
+    <!-- FØRSTE RAD -->
+
+    <div class="content-row">
+
+        <div class="text-box">
+
+            <h2>GIT</h2>
+
+            <p>
+                git er et distribuert versjonskontrollsystem
+                som brukes til å spore endringer i kildekode
+                og andre filer over tid
+            </p>
+
+        </div>
+
+
+        <div class="image-section">
+
+            <img class="side-image"
+                 src="Git-logo.png"
+                 alt="Git bilde">
+
+
+            <details class="list-container">
+
+                <summary class="list-button">
+                    Vis liste
+                </summary>
+
+
+                <div class="list-box">
+
+                    <h2>git kommandoer</h2>
+
+                    <ul>
+
+                        <li>
+                            Git config, sette og endre
+                            innstillinger i git
+                        </li>
+
+                        <li>
+                            Git init, gjør en normal
+                            mappe om til en git mappe
+                        </li>
+
+                        <li>
+                            Git status, lar deg se hvilke
+                            endringer som har blitt gjort
+                        </li>
+
+                        <li>
+                            Git add, brukes til å fortelle
+                            Git hvilke endringer du vil ha
+                            med i neste commit.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </details>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ANDRE RAD -->
+
+    <div class="content-row">
+
+        <div class="text-box">
+
+            <h2>GITHUB</h2>
+
+            <p>
+                GitHub er en skybasert nettside og plattform der utviklere lagrer, deler og samarbeider om programvare
+            </p>
+
+        </div>
+
+
+        <img class="side-image"
+             src="github.png"
+             alt="Git Bash bilde">
+
+    </div>
+
+
+
+</body>
+  <div class="content-row">
+
+        <div class="text-box">
+
+            <h2>GIT BASH</h2>
+
+            <p>
+               Git Bash er et program for Windows som gir deg en kommandolinje (terminal) med Linux-lignende verktøy og Git
+            </p>
+
+        </div>
+
+
+        <div class="image-section">
+
+            <img class="side-image"
+                 src="What-is-Git-Bash-01_OG.png"
+                 alt="Git bilde">
+
+
+            <details class="list-container">
+
+                <summary class="list-button">
+                    Vis liste
+                </summary>
+
+
+                <div class="list-box">
+
+                    <h2>git bash kommandoer</h2>
+
+                    <ul>
+
+                        <li>
+                            cd, tar deg til en annen mappe
+                        </li>
+
+                        <li>
+                           ls, vis inhold i mappen du står i
+                        </li>
+
+                        <li>
+                           mkdir, opprett ny mappe
+                        </li>
+
+                        <li>
+                           pwd, vis hele banen til mappen du befiner deg i
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </details>
+
+        </div>
+
+    </div>
+
+<div class="content-row">
+
+        <div class="text-box">
+
+            <h2>EKSTRA TING</h2>
+
+            <p>
+               
+
+        </div>
+
+
+        <div class="image-section">
+
+            <img class="side-image"
+                 src="20260826_091218.jpg"
+                 alt="Git bilde">
+
+
+            <details class="list-container">
+
+                <summary class="list-button">
+                    Vis liste
+                </summary>
+
+
+                <div class="list-box">
+
+                    <h2>EKSTRA</h2>
+
+                    <ul>
+
+                        <li>
+                          git i vscode: Du bruker Git direkte i Visual Studio Code (VS Code) gjennom det innebygdegrensesnittet for kildekodekontroll
+                        </li>
+
+                        <li>
+                          hva er en .md fil: en md fil er et tekst dokument som bruker markdown
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </details>
+
+        </div>
+
+    </div>
+
+</html>
